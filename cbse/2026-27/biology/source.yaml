@@ -1,0 +1,10 @@
+schema-version: 1
+id: cbse-2026-27-biology
+issuer: CBSE
+edition: "2026-27"
+subjects: [biology]
+classes: [11, 12]
+source-page: https://cbseacademic.nic.in/curriculum_2027.html
+pdf-url: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Biology_SecP2_2026-27.pdf
+pdf-sha256: 3a5767515b41b12b9356151e759beba48bb15a1b711b96c321fa273a7fa7a6ee
+verified-on: "2026-12-08"

@@ -1,0 +1,10 @@
+schema-version: 1
+id: cbse-2026-27-physics
+issuer: CBSE
+edition: "2026-27"
+subjects: [physics]
+classes: [11, 12]
+source-page: https://cbseacademic.nic.in/curriculum_2027.html
+pdf-url: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf
+pdf-sha256: 9e32271cf5a86caa605cffe2a4b5e19710abc3d3a8715ef725ba78cd94caf1f7
+verified-on: "2026-12-08"

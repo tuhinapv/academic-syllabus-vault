@@ -1,0 +1,10 @@
+schema-version: 1
+id: cbse-2026-27-mathematics
+issuer: CBSE
+edition: "2026-27"
+subjects: [mathematics]
+classes: [11, 12]
+source-page: https://cbseacademic.nic.in/curriculum_2027.html
+pdf-url: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf
+pdf-sha256: 5bf4105d4076189fe00b879fd6d41ffadec87a894a078a7fb912b2f219769572
+verified-on: "2026-12-08"

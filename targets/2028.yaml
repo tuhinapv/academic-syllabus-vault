@@ -1,0 +1,46 @@
+schema-version: 1
+target-year: 2028
+status: pending-review
+targets:
+  cbse:
+    status: pending
+    official-page: https://cbseacademic.nic.in/curriculum_2027.html
+    approved-sources: []
+    reference-sources: [cbse-2026-27-physics, cbse-2026-27-chemistry, cbse-2026-27-biology, cbse-2026-27-mathematics]
+    note: Select the applicable academic session for each class; 2026-27 is an earlier reference.
+  isc:
+    status: pending
+    official-page: https://cisce.org/regulations-and-syllabus-isc-2028/
+    approved-sources: []
+    reference-sources: [isc-2027-physics, isc-2027-chemistry, isc-2027-biology, isc-2027-mathematics]
+    note: The 2028 page is available; verify subject PDF links, editions, and class applicability.
+  wbchse:
+    status: pending
+    official-page: https://wbchse.wb.gov.in/student/curriculum-syllabus/
+    approved-sources: []
+    reference-sources: [wbchse-upload-2026-physics, wbchse-upload-2026-chemistry, wbchse-upload-2026-biology, wbchse-upload-2026-mathematics]
+    note: The official 2026-upload science PDFs are references only; verify their editions and class/session applicability, then confirm the 2028 syllabus.
+  jee-main:
+    status: pending
+    official-page: https://jeemain.nta.nic.in/document/syllabus-2027/
+    approved-sources: []
+    reference-sources: [jee-main-2027]
+    note: The 2027 syllabus is an earlier reference; verify the 2028 syllabus.
+  jee-advanced:
+    status: pending
+    official-page: https://jeeadv.ac.in/syllabus.html
+    approved-sources: []
+    reference-sources: [jee-advanced-2026]
+    note: The 2027 syllabus page says coming soon; verify the 2028 syllabus when available.
+  neet-ug:
+    status: pending
+    official-page: https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/
+    approved-sources: []
+    reference-sources: [neet-ug-2026]
+    note: The 2026 syllabus is an earlier reference; verify the 2028 syllabus.
+  wbjee:
+    status: pending
+    official-page: https://wbjeeb.nic.in/wbjee/
+    approved-sources: []
+    reference-sources: [wbjee-2026-bulletin]
+    note: The 2026 bulletin is an earlier reference; verify the 2028 syllabus.

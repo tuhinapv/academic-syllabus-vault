@@ -1,0 +1,9 @@
+schema-version: 1
+id: jee-main-2027
+issuer: NTA
+edition: "2027"
+subjects: [mathematics, physics, chemistry, aptitude, drawing, planning]
+source-page: https://jeemain.nta.nic.in/document/syllabus-2027/
+pdf-url: https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf
+pdf-sha256: 823ec5afaf30f19d4f0dc375159d8b843b944633e4edda58c9d910c145c32ccd
+verified-on: "2026-12-08"

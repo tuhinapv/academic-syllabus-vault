@@ -1,0 +1,9 @@
+schema-version: 1
+id: neet-ug-2026
+issuer: National Medical Commission
+edition: "2026"
+subjects: [physics, chemistry, biology]
+source-page: https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/
+pdf-url: https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf
+pdf-sha256: 8b16375b6143a29743d3392915bbed0f886d3764f2f2d17932faa0b852a3a089
+verified-on: "2026-12-08"

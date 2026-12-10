@@ -1,0 +1,12 @@
+schema-version: 1
+id: wbchse-upload-2026-physics
+issuer: WBCHSE
+edition: null
+subjects: [physics]
+classes: null
+source-page: https://wbchse.wb.gov.in/curriculum-syllabus-set-i/
+pdf-url: https://wbchse.wb.gov.in/wp-content/uploads/2026/07/PHYS.pdf
+pdf-sha256: null
+pdf-status: linked-not-retrieved
+verified-on: "2026-12-09"
+note: The 2026/07 path is the upload-year bucket; document edition and class coverage are not confirmed.

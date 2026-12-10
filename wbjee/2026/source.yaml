@@ -1,0 +1,10 @@
+schema-version: 1
+id: wbjee-2026-bulletin
+issuer: WBJEEB
+edition: "2026"
+subjects: [physics, chemistry, mathematics]
+source-page: https://wbjeeb.nic.in/wbjee/
+pdf-url: https://cdnbbsr.s3waas.gov.in/s3d2a27e83d429f0dcae6b937cf440aeb1/uploads/2026/03/202603101506582412.pdf
+pdf-sha256: 7d4fbe332bfd84ad9323578d7222d327e1376a59df6497bc428c9a64e0630a7c
+verified-on: "2026-12-08"
+document-type: information-bulletin

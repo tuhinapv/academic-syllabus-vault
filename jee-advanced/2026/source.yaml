@@ -1,0 +1,9 @@
+schema-version: 1
+id: jee-advanced-2026
+issuer: IIT Roorkee
+edition: "2026"
+subjects: [physics, chemistry, mathematics]
+source-page: https://jeeadv.ac.in/
+pdf-url: https://jeeadv.ac.in/documents/jee-advanced-2026-syllabus.pdf
+pdf-sha256: 6dbc2abd1ab37e8f333dcc69020fcc8650de35b8f077acc7c8567d23a5373141
+verified-on: "2026-12-08"

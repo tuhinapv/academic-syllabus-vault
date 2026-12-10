@@ -1,0 +1,11 @@
+schema-version: 1
+id: isc-2027-chemistry
+issuer: CISCE
+edition: "2027"
+subjects: [chemistry]
+classes: null
+source-page: https://cisce.org/regulations-and-syllabus-isc-2027/
+pdf-url: https://cisce.org/wp-content/uploads/2025/04/19.-ISC-Chemistry-1.pdf
+pdf-sha256: null
+pdf-status: linked-not-retrieved
+verified-on: "2026-12-08"

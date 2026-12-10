@@ -1,0 +1,10 @@
+schema-version: 1
+id: cbse-2026-27-chemistry
+issuer: CBSE
+edition: "2026-27"
+subjects: [chemistry]
+classes: [11, 12]
+source-page: https://cbseacademic.nic.in/curriculum_2027.html
+pdf-url: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf
+pdf-sha256: 5610f09d357d3ccc9a7b39fc29cb7b1f4530847753783b16c72fff691acd2418
+verified-on: "2026-12-08"
